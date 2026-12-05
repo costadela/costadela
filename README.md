@@ -55,13 +55,8 @@ Acredito que desenvolver software vai além de fazer o código funcionar. É com
 
 Tem um problema que precisa de uma solução?
 
+---
 
-<p>
-  <a href="https://vitorcostadela.com">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-000000?style=flat-square" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/vitorcostadela">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" />
-  </a>
-</p>
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-000000?style=flat-square)](https://vitorcostadela.com)
+&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/vitorcostadela)
